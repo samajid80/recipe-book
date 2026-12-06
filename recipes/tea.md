@@ -3,3 +3,4 @@
 - Water
 - Tea leaves
 - Sugar
+- Milk
