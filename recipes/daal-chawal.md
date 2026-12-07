@@ -1,0 +1,4 @@
+# Daal chawal
+
+- Lentils
+- Rice
