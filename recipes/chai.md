@@ -2,6 +2,6 @@
 
 - 1.5 cups water
 - Black tea leaves
-- 2 tsp sugar
+- 2 tsp Jaggery
 - Milk (full cream or oat)
 - Cardamom
