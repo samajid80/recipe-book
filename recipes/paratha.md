@@ -2,3 +2,5 @@
 
 - Flour
 - Ghee
+- Water
+- Salt
