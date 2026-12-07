@@ -1,0 +1,4 @@
+# Paratha
+
+- Flour
+- Ghee
