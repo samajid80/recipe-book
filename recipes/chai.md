@@ -3,5 +3,5 @@
 - Water
 - Black tea leaves
 - Sugar
-- Milk
+- Milk (full cream)
 - Cardamom
