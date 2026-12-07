@@ -1,7 +1,7 @@
 # Tea 
 
 - Water
-- Tea leaves
+- Black tea leaves
 - Sugar
 - Milk
 - Cardamom
