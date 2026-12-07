@@ -1,1 +1,2 @@
 # Lentil soup
+- Cumin
