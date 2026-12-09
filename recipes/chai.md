@@ -9,3 +9,9 @@
 
 - Rooh Afza
 - Kashmiri Chai
+## Cooking Steps
+
+
+- Add Water
+- Add Tea leaves
+- Boil Water
