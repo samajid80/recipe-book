@@ -6,3 +6,6 @@
 - Milk (full cream or oat)
 - Cardamom
 ## Drinks
+
+- Rooh Afza
+- Kashmiri Chai
