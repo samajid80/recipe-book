@@ -15,3 +15,4 @@
 - Add Water
 - Add Tea leaves
 - Boil Water
+- Serving for 2 Persons
